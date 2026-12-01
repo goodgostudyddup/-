@@ -1,0 +1,34 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: study-planner-backend
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    # ???serverTimezone ??? Asia/Shanghai
+    url: jdbc:mysql://localhost:3306/db_schema?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: root
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      database: 0
+      # password: ???? Redis ?????????
+
+  jackson:
+    time-zone: GMT+8
+    date-format: yyyy-MM-dd HH:mm:ss
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    # ?????? SQL ???????
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+jwt:
+  secret : study-planner-jwt-secret-key-2026-must-be-at-least-32-chars
+  expire-hours : 168
