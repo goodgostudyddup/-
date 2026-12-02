@@ -6,7 +6,7 @@ import lombok.Data;
 import java.time.LocalDate;
 
 @Data
-public class GoalRequset {
+public class GoalRequest {
     @NotBlank(message = "目标名称不能为空")
     @Size(max = 100, message = "目标名称不能超过100字")
     private String title;
