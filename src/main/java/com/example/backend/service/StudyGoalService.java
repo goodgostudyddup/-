@@ -40,7 +40,7 @@ public class StudyGoalService {
         return studyGoal;
     }
 
-    public List<StudyGoal> listGoals(Long userId , String status , String category){
+    public List<StudyGoal> goalList(Long userId , String status , String category){
         LambdaQueryWrapper<StudyGoal> queryWrapper = new LambdaQueryWrapper<>();
         queryWrapper.eq(StudyGoal::getUserId,userId)
                 .eq(StringUtils.hasText(status),StudyGoal::getStatus,status)
