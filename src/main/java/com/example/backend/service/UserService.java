@@ -1,23 +1,26 @@
 package com.example.backend.service;
 
 import com.baomidou.mybatisplus.core.conditions.update.LambdaUpdateWrapper;
+import com.example.backend.dto.TimeSlot;
 import com.example.backend.dto.UpdateProfileRequest;
 import com.example.backend.dto.UserProfileResponse;
 import com.example.backend.entity.SysUser;
 import com.example.backend.exception.BizException;
 import com.example.backend.mapper.SysUserMapper;
 import com.fasterxml.jackson.core.JsonProcessingException;
+import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-import com.example.backend.dto.TimeSlot;
-import com.fasterxml.jackson.core.type.TypeReference;
 import org.springframework.util.StringUtils;
 
 import java.time.LocalTime;
 import java.util.Comparator;
 import java.util.List;
 
+/*
+ * 用户服务接口
+ */
 @Service
 @RequiredArgsConstructor
 public class UserService {

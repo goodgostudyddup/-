@@ -14,7 +14,9 @@ import org.springframework.transaction.annotation.Transactional;
 import org.springframework.util.StringUtils;
 
 import java.util.List;
-
+/*
+ * 学习目标服务接口
+ */
 @Service
 @RequiredArgsConstructor
 public class StudyGoalService {

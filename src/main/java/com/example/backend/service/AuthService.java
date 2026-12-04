@@ -13,10 +13,15 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.util.StringUtils;
 
+/**
+ * 认证服务类，处理用户注册、登录等认证相关功能
+ */
 @Service
 @RequiredArgsConstructor
 public class AuthService {
+    // 用户数据访问接口，用于数据库操作
     private final SysUserMapper sysUserMapper;
+    // 密码编码器，用于密码加密和验证
     private final PasswordEncoder passwordEncoder;
     private final JwtUtil jwtUtil;
 
